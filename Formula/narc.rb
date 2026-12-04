@@ -5,28 +5,28 @@
 class Narc < Formula
   desc "Admin command-line interface for Nais"
   homepage "https://github.com/nais/narcos"
-  version "v2.10.0"
+  version "v2.11.0"
   version_scheme 1
 
   on_macos do
     on_intel do
-      url "https://github.com/nais/narcos/releases/download/v2.10.0/narc-cli_darwin_amd64.tgz"
-      sha256 "4BF607EBEE0B0ADD7946FA9A850813B95013FEDA1604DD32023D4D01C160F1FC"
+      url "https://github.com/nais/narcos/releases/download/v2.11.0/narc-cli_darwin_amd64.tgz"
+      sha256 "8A384CBA825D2A94451AB0D91273D117DC8B3C3FCCC67B34EE11500B1E08B4CC"
     end
     on_arm do
-      url "https://github.com/nais/narcos/releases/download/v2.10.0/narc-cli_darwin_arm64.tgz"
-      sha256 "8866D2DBC295ACEEC590824FF63F9083E06C31096D4DD6A7C6B442DBA3F0A6E1"
+      url "https://github.com/nais/narcos/releases/download/v2.11.0/narc-cli_darwin_arm64.tgz"
+      sha256 "FD4BC7C8BCE92587C826D1AF0CABAA13FE20F2F1DCA59727E360B5E8444DC48A"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/nais/narcos/releases/download/v2.10.0/narc-cli_linux_amd64.tgz"
-      sha256 "32EFBC8E776B03543651F5DA9B2B2D907BCA8FB76682042217092B74D799BB10"
+      url "https://github.com/nais/narcos/releases/download/v2.11.0/narc-cli_linux_amd64.tgz"
+      sha256 "46CE01A0EEEF46B499464ABF4F469FDEE1093B4692B8DD99793D4319C1DF8F0F"
     end
     on_arm do
-      url "https://github.com/nais/narcos/releases/download/v2.10.0/narc-cli_linux_arm64.tgz"
-      sha256 "CD13D9EB25D6373690EAF6241B78A632D501C0B3AEB6CB22619E2C49D7FBF67C"
+      url "https://github.com/nais/narcos/releases/download/v2.11.0/narc-cli_linux_arm64.tgz"
+      sha256 "9FDF849B04924BCF962357F05E08BCD2BBBF6959245C4DB8B0D9107E632F1099"
     end
   end
 
