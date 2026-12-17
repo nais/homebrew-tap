@@ -4,28 +4,28 @@
 class Nais < Formula
   desc "Command-line interface for Nais"
   homepage "https://github.com/nais/cli"
-  version "12.4.3"
+  version "12.5.0"
   version_scheme 1
 
   on_macos do
     on_intel do
-      url "https://github.com/nais/cli/releases/download/v12.4.3/nais-cli_darwin_amd64.tgz"
-      sha256 "7b90e92bf43dd1b0fa6dded2fac2183722934da68a8e7fac6624e15281403fbd"
+      url "https://github.com/nais/cli/releases/download/v12.5.0/nais-cli_darwin_amd64.tgz"
+      sha256 "6964167c1fdd8045c2e212691cf188e29d65d3987c554affe5bdc7e0b1b0cc35"
     end
     on_arm do
-      url "https://github.com/nais/cli/releases/download/v12.4.3/nais-cli_darwin_arm64.tgz"
-      sha256 "d8f1d1b131de355be4e76de769279e8685411eebdc6a46b76e3483a15e99d3ea"
+      url "https://github.com/nais/cli/releases/download/v12.5.0/nais-cli_darwin_arm64.tgz"
+      sha256 "55100b2374acd330f3896355e9526717d4d684248d6cf7b7fc1708d97045c4f3"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/nais/cli/releases/download/v12.4.3/nais-cli_linux_amd64.tgz"
-      sha256 "4467c2830cb7b4429d54b9f18b5ed2e58bb6a30dd9c0f50eff95c76d81f34428"
+      url "https://github.com/nais/cli/releases/download/v12.5.0/nais-cli_linux_amd64.tgz"
+      sha256 "f0a8f27965ff0c6e53695d33b1e94e26609ba84d3fba99c735fb7a63450bb542"
     end
     on_arm do
-      url "https://github.com/nais/cli/releases/download/v12.4.3/nais-cli_linux_arm64.tgz"
-      sha256 "989666b6186203a8b9c1d0116653a817986ee8c20262b4775919f566de34180b"
+      url "https://github.com/nais/cli/releases/download/v12.5.0/nais-cli_linux_arm64.tgz"
+      sha256 "e6a4c041210798a41ac9d424c84cadd56b8fee07ef140259941673c888e3d979"
     end
   end
 
